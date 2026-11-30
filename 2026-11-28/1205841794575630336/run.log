@@ -1,0 +1,27 @@
+2026-11-30 02:51:31  INFO      === Starting analysis for account: 1205841794575630336 ===
+2026-11-30 02:51:31  INFO      Account name: Chartered Speed-OSRTC
+2026-11-30 02:51:31  INFO      [1/1] Fetching trip_agg for account: 1205841794575630336
+2026-11-30 02:51:31  INFO      Fetching vehicle page: 1
+2026-11-30 02:51:32  INFO      Fetching vehicle page: 2
+2026-11-30 02:51:33  INFO      Fetching vehicle page: 3
+2026-11-30 02:51:33  INFO      Total vehicles collected for account 1205841794575630336: 1195
+2026-11-30 02:52:02  INFO      Total trips collected for account 1205841794575630336: 8414
+2026-11-30 02:58:41  INFO        account 1205841794575630336: fetched 8537 records (86 pages)
+2026-11-30 02:58:41  INFO      Total trip-agg records collected across 1 accounts: 8537
+2026-11-30 03:00:01  WARNING   Alert count fetch failed for 8414/8414 trips
+2026-11-30 03:00:03  INFO      Summary written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-11-28/1205841794575630336/summary.json
+2026-11-30 03:00:03  INFO      ===== Trip Aggregation Analysis Summary =====
+2026-11-30 03:00:03  INFO      Trips after merge/filters: 7076
+2026-11-30 03:00:03  INFO      Completely processed trips: 7070
+2026-11-30 03:00:03  INFO      Missing trips in trip_agg: 0
+2026-11-30 03:00:03  INFO      Unbroken unmatched trips: 0
+2026-11-30 03:00:03  INFO      Broken unmatched trips: 23
+2026-11-30 03:00:03  INFO      ----- Step Timings -----
+2026-11-30 03:00:03  INFO        fetch_accounts_with_access            0.03s
+2026-11-30 03:00:03  INFO        fetch_trip_agg_data                 430.24s
+2026-11-30 03:00:03  INFO        get_trips_for_account                30.74s
+2026-11-30 03:00:03  INFO        prepare_dataframes                    0.61s
+2026-11-30 03:00:03  INFO        analyze_trip_agg                     14.29s
+2026-11-30 03:00:03  INFO        analyze_alerts                       65.10s
+2026-11-30 03:00:03  INFO        total                               541.01s
+2026-11-30 03:00:03  INFO      Reports written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-11-28/1205841794575630336
