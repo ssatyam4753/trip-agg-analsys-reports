@@ -1,0 +1,25 @@
+2026-12-02 02:47:58  INFO      === Starting analysis for account: 642689989225816064 ===
+2026-12-02 02:47:58  INFO      Account name: Indore Intercity
+2026-12-02 02:47:58  INFO      [1/1] Fetching trip_agg for account: 642689989225816064
+2026-12-02 02:47:58  INFO      Fetching vehicle page: 1
+2026-12-02 02:47:58  INFO      Total vehicles collected for account 642689989225816064: 229
+2026-12-02 02:48:01  INFO      Total trips collected for account 642689989225816064: 616
+2026-12-02 02:48:29  INFO        account 642689989225816064: fetched 687 records (7 pages)
+2026-12-02 02:48:29  INFO      Total trip-agg records collected across 1 accounts: 687
+2026-12-02 02:48:35  WARNING   Alert count fetch failed for 616/616 trips
+2026-12-02 02:48:35  INFO      Summary written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-11-30/642689989225816064/summary.json
+2026-12-02 02:48:35  INFO      ===== Trip Aggregation Analysis Summary =====
+2026-12-02 02:48:35  INFO      Trips after merge/filters: 322
+2026-12-02 02:48:35  INFO      Completely processed trips: 317
+2026-12-02 02:48:35  INFO      Missing trips in trip_agg: 0
+2026-12-02 02:48:35  INFO      Unbroken unmatched trips: 0
+2026-12-02 02:48:35  INFO      Broken unmatched trips: 24
+2026-12-02 02:48:35  INFO      ----- Step Timings -----
+2026-12-02 02:48:35  INFO        fetch_accounts_with_access            0.02s
+2026-12-02 02:48:35  INFO        fetch_trip_agg_data                  31.15s
+2026-12-02 02:48:35  INFO        get_trips_for_account                 3.82s
+2026-12-02 02:48:35  INFO        prepare_dataframes                    0.05s
+2026-12-02 02:48:35  INFO        analyze_trip_agg                      3.52s
+2026-12-02 02:48:35  INFO        analyze_alerts                        2.32s
+2026-12-02 02:48:35  INFO        total                                40.88s
+2026-12-02 02:48:35  INFO      Reports written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-11-30/642689989225816064
