@@ -1,0 +1,33 @@
+2026-12-05 02:35:42  INFO      === Starting analysis for account: 632578958264631296 ===
+2026-12-05 02:35:42  INFO      Account name: K M Translogistics  Pvt Ltd ( KMT)
+2026-12-05 02:35:42  INFO      [1/1] Fetching trip_agg for account: 632578958264631296
+2026-12-05 02:35:42  INFO      Fetching vehicle page: 1
+2026-12-05 02:35:43  INFO      Fetching vehicle page: 2
+2026-12-05 02:35:43  INFO      Fetching vehicle page: 3
+2026-12-05 02:35:43  INFO      Fetching vehicle page: 4
+2026-12-05 02:35:44  INFO      Fetching vehicle page: 5
+2026-12-05 02:35:45  INFO      Total vehicles collected for account 632578958264631296: 2031
+2026-12-05 02:36:08  INFO      Total trips collected for account 632578958264631296: 6162
+2026-12-05 02:38:42  ERROR     Request failed after 3 attempts: http://internal-apis.intangles.com/trip/aggregated?account_id=632578958264631296&pnum=1&psize=100&start_time=1796256000000&end_time=1796342399000 | error: 504 Server Error: Gateway Time-out for url: http://internal-apis.intangles.com/trip/aggregated?account_id=632578958264631296&pnum=1&psize=100&start_time=1796256000000&end_time=1796342399000
+2026-12-05 02:38:42  WARNING     page 1 failed (1/3 consecutive)
+2026-12-05 02:46:09  INFO        account 632578958264631296: fetched 6165 records (63 pages)
+2026-12-05 02:46:09  INFO      Total trip-agg records collected across 1 accounts: 6165
+2026-12-05 02:46:25  INFO      Attempting second-pass fetch for 124 missing trips by trip_id
+2026-12-05 02:47:27  INFO      Second-pass recovered 100 missing trips, 24 still missing
+2026-12-05 02:47:56  WARNING   Alert count fetch failed for 6162/6162 trips
+2026-12-05 02:47:57  INFO      Summary written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-03/632578958264631296/summary.json
+2026-12-05 02:47:57  INFO      ===== Trip Aggregation Analysis Summary =====
+2026-12-05 02:47:57  INFO      Trips after merge/filters: 3090
+2026-12-05 02:47:57  INFO      Completely processed trips: 3089
+2026-12-05 02:47:57  INFO      Missing trips in trip_agg: 24
+2026-12-05 02:47:57  INFO      Unbroken unmatched trips: 0
+2026-12-05 02:47:57  INFO      Broken unmatched trips: 0
+2026-12-05 02:47:57  INFO      ----- Step Timings -----
+2026-12-05 02:47:57  INFO        fetch_accounts_with_access            0.02s
+2026-12-05 02:47:57  INFO        fetch_trip_agg_data                 626.91s
+2026-12-05 02:47:57  INFO        get_trips_for_account                25.86s
+2026-12-05 02:47:57  INFO        prepare_dataframes                    0.27s
+2026-12-05 02:47:57  INFO        analyze_trip_agg                     77.04s
+2026-12-05 02:47:57  INFO        analyze_alerts                       29.52s
+2026-12-05 02:47:57  INFO        total                               759.63s
+2026-12-05 02:47:57  INFO      Reports written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-03/632578958264631296
