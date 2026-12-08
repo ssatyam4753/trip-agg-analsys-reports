@@ -1,0 +1,31 @@
+2026-12-08 03:00:27  INFO      === Starting analysis for account: 632578958264631296 ===
+2026-12-08 03:00:27  INFO      Account name: K M Translogistics  Pvt Ltd ( KMT)
+2026-12-08 03:00:27  INFO      [1/1] Fetching trip_agg for account: 632578958264631296
+2026-12-08 03:00:27  INFO      Fetching vehicle page: 1
+2026-12-08 03:00:27  INFO      Fetching vehicle page: 2
+2026-12-08 03:00:27  INFO      Fetching vehicle page: 3
+2026-12-08 03:00:28  INFO      Fetching vehicle page: 4
+2026-12-08 03:00:29  INFO      Fetching vehicle page: 5
+2026-12-08 03:00:29  INFO      Total vehicles collected for account 632578958264631296: 2032
+2026-12-08 03:01:17  INFO      Total trips collected for account 632578958264631296: 5468
+2026-12-08 03:05:18  INFO        account 632578958264631296: fetched 5602 records (57 pages)
+2026-12-08 03:05:18  INFO      Total trip-agg records collected across 1 accounts: 5602
+2026-12-08 03:05:18  INFO      Attempting second-pass fetch for 19 missing trips by trip_id
+2026-12-08 03:05:19  WARNING   Second-pass fetch returned no records for 19 missing trips
+2026-12-08 03:05:42  WARNING   Alert count fetch failed for 5468/5468 trips
+2026-12-08 03:05:42  INFO      Summary written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-06/632578958264631296/summary.json
+2026-12-08 03:05:42  INFO      ===== Trip Aggregation Analysis Summary =====
+2026-12-08 03:05:42  INFO      Trips after merge/filters: 3166
+2026-12-08 03:05:42  INFO      Completely processed trips: 3166
+2026-12-08 03:05:42  INFO      Missing trips in trip_agg: 19
+2026-12-08 03:05:42  INFO      Unbroken unmatched trips: 0
+2026-12-08 03:05:42  INFO      Broken unmatched trips: 0
+2026-12-08 03:05:42  INFO      ----- Step Timings -----
+2026-12-08 03:05:42  INFO        fetch_accounts_with_access            0.02s
+2026-12-08 03:05:42  INFO        fetch_trip_agg_data                 291.09s
+2026-12-08 03:05:42  INFO        get_trips_for_account                50.13s
+2026-12-08 03:05:42  INFO        prepare_dataframes                    0.19s
+2026-12-08 03:05:42  INFO        analyze_trip_agg                      0.96s
+2026-12-08 03:05:42  INFO        analyze_alerts                       23.06s
+2026-12-08 03:05:42  INFO        total                               365.45s
+2026-12-08 03:05:42  INFO      Reports written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-06/632578958264631296
