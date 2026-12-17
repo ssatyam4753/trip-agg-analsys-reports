@@ -1,0 +1,25 @@
+2026-12-17 03:00:45  INFO      === Starting analysis for account: 649034868264558592 ===
+2026-12-17 03:00:45  INFO      Account name: RajRatan Travels
+2026-12-17 03:00:45  INFO      [1/1] Fetching trip_agg for account: 649034868264558592
+2026-12-17 03:00:45  INFO      Fetching vehicle page: 1
+2026-12-17 03:00:46  INFO      Total vehicles collected for account 649034868264558592: 139
+2026-12-17 03:00:50  INFO      Total trips collected for account 649034868264558592: 358
+2026-12-17 03:01:01  INFO        account 649034868264558592: fetched 437 records (5 pages)
+2026-12-17 03:01:01  INFO      Total trip-agg records collected across 1 accounts: 437
+2026-12-17 03:01:06  WARNING   Alert count fetch failed for 358/358 trips
+2026-12-17 03:01:06  INFO      Summary written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-15/649034868264558592/summary.json
+2026-12-17 03:01:06  INFO      ===== Trip Aggregation Analysis Summary =====
+2026-12-17 03:01:06  INFO      Trips after merge/filters: 182
+2026-12-17 03:01:06  INFO      Completely processed trips: 182
+2026-12-17 03:01:06  INFO      Missing trips in trip_agg: 0
+2026-12-17 03:01:06  INFO      Unbroken unmatched trips: 0
+2026-12-17 03:01:06  INFO      Broken unmatched trips: 1
+2026-12-17 03:01:06  INFO      ----- Step Timings -----
+2026-12-17 03:01:06  INFO        fetch_accounts_with_access            0.02s
+2026-12-17 03:01:06  INFO        fetch_trip_agg_data                  15.64s
+2026-12-17 03:01:06  INFO        get_trips_for_account                 4.75s
+2026-12-17 03:01:06  INFO        prepare_dataframes                    0.03s
+2026-12-17 03:01:06  INFO        analyze_trip_agg                      3.28s
+2026-12-17 03:01:06  INFO        analyze_alerts                        1.69s
+2026-12-17 03:01:06  INFO        total                                25.42s
+2026-12-17 03:01:06  INFO      Reports written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-15/649034868264558592
