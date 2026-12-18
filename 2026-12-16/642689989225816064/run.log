@@ -1,0 +1,26 @@
+2026-12-18 02:45:14  INFO      === Starting analysis for account: 642689989225816064 ===
+2026-12-18 02:45:14  INFO      Account name: Indore Intercity
+2026-12-18 02:45:14  INFO      [1/1] Fetching trip_agg for account: 642689989225816064
+2026-12-18 02:45:14  INFO      Fetching vehicle page: 1
+2026-12-18 02:45:15  INFO      Total vehicles collected for account 642689989225816064: 230
+2026-12-18 02:45:21  INFO      Total trips collected for account 642689989225816064: 593
+2026-12-18 02:46:22  INFO        account 642689989225816064: fetched 615 records (7 pages)
+2026-12-18 02:46:22  INFO      Total trip-agg records collected across 1 accounts: 615
+2026-12-18 02:46:22  WARNING   Excluding 1 trips with missing end_time from comparison
+2026-12-18 02:46:28  WARNING   Alert count fetch failed for 593/593 trips
+2026-12-18 02:46:28  INFO      Summary written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-16/642689989225816064/summary.json
+2026-12-18 02:46:28  INFO      ===== Trip Aggregation Analysis Summary =====
+2026-12-18 02:46:28  INFO      Trips after merge/filters: 319
+2026-12-18 02:46:28  INFO      Completely processed trips: 319
+2026-12-18 02:46:28  INFO      Missing trips in trip_agg: 0
+2026-12-18 02:46:28  INFO      Unbroken unmatched trips: 0
+2026-12-18 02:46:28  INFO      Broken unmatched trips: 1
+2026-12-18 02:46:28  INFO      ----- Step Timings -----
+2026-12-18 02:46:28  INFO        fetch_accounts_with_access            0.02s
+2026-12-18 02:46:28  INFO        fetch_trip_agg_data                  67.36s
+2026-12-18 02:46:28  INFO        get_trips_for_account                 6.20s
+2026-12-18 02:46:28  INFO        prepare_dataframes                    0.04s
+2026-12-18 02:46:28  INFO        analyze_trip_agg                      1.73s
+2026-12-18 02:46:28  INFO        analyze_alerts                        4.41s
+2026-12-18 02:46:28  INFO        total                                79.76s
+2026-12-18 02:46:28  INFO      Reports written to: /root/code/algorithms/app/scripts/camera/trip_agg_analysis_script/output/2026-12-16/642689989225816064
